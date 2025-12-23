@@ -1,0 +1,100 @@
+# ============================================
+# .NET  Visual Studio
+# ============================================
+
+## Build results
+bin
+obj
+
+## User-specific files
+.user
+.rsuser
+.suo
+.userosscache
+.sln.docstates
+
+## Visual Studio cache
+.vs
+
+## Rider
+.idea
+
+## VS Code
+.vscode
+!.vscodesettings.json
+!.vscodeextensions.json
+!.vscodelaunch.json
+!.vscodetasks.json
+
+# ============================================
+# .NET Core  SDK
+# ============================================
+
+## Runtime files
+.dll
+.exe
+.pdb
+
+## Project lock files
+project.lock.json
+project.fragment.lock.json
+
+# ============================================
+# Logs
+# ============================================
+
+.log
+
+# ============================================
+# Test Results
+# ============================================
+
+TestResults
+
+# ============================================
+# NuGet
+# ============================================
+
+## NuGet packages
+packages
+.nuget
+
+## NuGet v3's project.json files
+project.json
+
+# ============================================
+# OS Generated Files
+# ============================================
+
+## Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+## macOS
+.DS_Store
+
+# ============================================
+# Temporary Files
+# ============================================
+
+.tmp
+.temp
+.bak
+
+# ============================================
+# SQL Server
+# ============================================
+
+.mdf
+.ldf
+
+# ============================================
+# Optional (keep repo clean)
+# ============================================
+
+# Publish output
+publish
+
+# Coverage reports
+coverage
